@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Study Room - 專業大廳</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #ecf0f1; text-align: center; padding: 50px 20px;
+        }
+        .room-container {
+            display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; margin-top: 40px;
+        }
+        .room-card {
+            background: white; padding: 30px; border-radius: 15px; width: 300px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1); transition: transform 0.2s;
+        }
+        .room-card:hover { transform: translateY(-5px); }
+        .room-card h2 { color: #2c3e50; }
+        .room-card p { color: #7f8c8d; line-height: 1.6; }
+        .btn {
+            display: inline-block; padding: 12px 25px; margin-top: 15px; border-radius: 8px;
+            text-decoration: none; color: white; font-weight: bold; background-color: #3498db;
+        }
+        .btn-green { background-color: #2ecc71; }
+    </style>
+</head>
+<body>
+
+    <h1>Welcome to AI Study Room</h1>
+    <p>請選擇您今天要進入的自習室模式</p>
+
+    <div class="room-container">
+        <div class="room-card">
+            <h2>🖥️ 線上/沉浸自習室</h2>
+            <p>使用電腦 Webcam 進行 AI 視線與物件分析，適合需要長時間盯著螢幕或桌面的任務。</p>
+            <a href="ai-room.html" class="btn">進入教室</a>
+        </div>
+
+        <div class="room-card">
+            <h2>📱 手機翻轉自習室</h2>
+            <p>關閉鏡頭省電模式，使用手機陀螺儀偵測。將螢幕朝下平放即開始專注計時。</p>
+            <a href="flip-room.html" class="btn btn-green">進入教室</a>
+        </div>
+    </div>
+
+</body>
+</html>
